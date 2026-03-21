@@ -1,4 +1,4 @@
-# Simulated Adversarial Attacks on Smart Grid Environments using Grid2Op
+# Adversarial Attacks on Smart Grid Environments using Grid2Op
 
 ## Overview
 
